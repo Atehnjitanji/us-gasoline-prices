@@ -1,0 +1,540 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="792pt" height="482.4pt" viewBox="0 0 792 482.4" version="1.1">
+  <title>Monthly price changes for gasoline and Brent crude</title>
+  <defs>
+    <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+  </defs>
+  <g>
+    <g>
+      <path d="M 0 482.4 L 792 482.4 L 792 0 L 0 0 z" style="fill: #ffffff"/>
+    </g>
+    <g>
+      <g>
+        <path d="M 75.24 393.6384 L 762.696 393.6384 L 762.696 107.5752 L 75.24 107.5752 z" style="fill: #ffffff"/>
+      </g>
+      <g>
+        <g>
+          <g>
+            <path d="M 75.24 393.6384 L 75.24 107.5752" clip-path="url(#p025d65e16c)" style="fill: none; stroke: #e3e9eb; stroke-width: 0.8; stroke-linecap: square"/>
+          </g>
+          <g/>
+          <g>
+            <text style="font-size: 10.5px; font-family: 'DejaVu Sans',Arial,sans-serif; text-anchor: middle; fill: #435f70" x="75.24" y="409.616759">−30</text>
+          </g>
+        </g>
+        <g>
+          <g>
+            <path d="M 140.09434 393.6384 L 140.09434 107.5752" clip-path="url(#p025d65e16c)" style="fill: none; stroke: #e3e9eb; stroke-width: 0.8; stroke-linecap: square"/>
+          </g>
+          <g/>
+          <g>
+            <text style="font-size: 10.5px; font-family: 'DejaVu Sans',Arial,sans-serif; text-anchor: middle; fill: #435f70" x="140.09434" y="409.616759">−25</text>
+          </g>
+        </g>
+        <g>
+          <g>
+            <path d="M 204.948679 393.6384 L 204.948679 107.5752" clip-path="url(#p025d65e16c)" style="fill: none; stroke: #e3e9eb; stroke-width: 0.8; stroke-linecap: square"/>
+          </g>
+          <g/>
+          <g>
+            <text style="font-size: 10.5px; font-family: 'DejaVu Sans',Arial,sans-serif; text-anchor: middle; fill: #435f70" x="204.948679" y="409.616759">−20</text>
+          </g>
+        </g>
+        <g>
+          <g>
+            <path d="M 269.803019 393.6384 L 269.803019 107.5752" clip-path="url(#p025d65e16c)" style="fill: none; stroke: #e3e9eb; stroke-width: 0.8; stroke-linecap: square"/>
+          </g>
+          <g/>
+          <g>
+            <text style="font-size: 10.5px; font-family: 'DejaVu Sans',Arial,sans-serif; text-anchor: middle; fill: #435f70" x="269.803019" y="409.616759">−15</text>
+          </g>
+        </g>
+        <g>
+          <g>
+            <path d="M 334.657358 393.6384 L 334.657358 107.5752" clip-path="url(#p025d65e16c)" style="fill: none; stroke: #e3e9eb; stroke-width: 0.8; stroke-linecap: square"/>
+          </g>
+          <g/>
+          <g>
+            <text style="font-size: 10.5px; font-family: 'DejaVu Sans',Arial,sans-serif; text-anchor: middle; fill: #435f70" x="334.657358" y="409.616759">−10</text>
+          </g>
+        </g>
+        <g>
+          <g>
+            <path d="M 399.511698 393.6384 L 399.511698 107.5752" clip-path="url(#p025d65e16c)" style="fill: none; stroke: #e3e9eb; stroke-width: 0.8; stroke-linecap: square"/>
+          </g>
+          <g/>
+          <g>
+            <text style="font-size: 10.5px; font-family: 'DejaVu Sans',Arial,sans-serif; text-anchor: middle; fill: #435f70" x="399.511698" y="409.616759">−5</text>
+          </g>
+        </g>
+        <g>
+          <g>
+            <path d="M 464.366038 393.6384 L 464.366038 107.5752" clip-path="url(#p025d65e16c)" style="fill: none; stroke: #e3e9eb; stroke-width: 0.8; stroke-linecap: square"/>
+          </g>
+          <g/>
+          <g>
+            <text style="font-size: 10.5px; font-family: 'DejaVu Sans',Arial,sans-serif; text-anchor: middle; fill: #435f70" x="464.366038" y="409.616759">0</text>
+          </g>
+        </g>
+        <g>
+          <g>
+            <path d="M 529.220377 393.6384 L 529.220377 107.5752" clip-path="url(#p025d65e16c)" style="fill: none; stroke: #e3e9eb; stroke-width: 0.8; stroke-linecap: square"/>
+          </g>
+          <g/>
+          <g>
+            <text style="font-size: 10.5px; font-family: 'DejaVu Sans',Arial,sans-serif; text-anchor: middle; fill: #435f70" x="529.220377" y="409.616759">+5</text>
+          </g>
+        </g>
+        <g>
+          <g>
+            <path d="M 594.074717 393.6384 L 594.074717 107.5752" clip-path="url(#p025d65e16c)" style="fill: none; stroke: #e3e9eb; stroke-width: 0.8; stroke-linecap: square"/>
+          </g>
+          <g/>
+          <g>
+            <text style="font-size: 10.5px; font-family: 'DejaVu Sans',Arial,sans-serif; text-anchor: middle; fill: #435f70" x="594.074717" y="409.616759">+10</text>
+          </g>
+        </g>
+        <g>
+          <g>
+            <path d="M 658.929057 393.6384 L 658.929057 107.5752" clip-path="url(#p025d65e16c)" style="fill: none; stroke: #e3e9eb; stroke-width: 0.8; stroke-linecap: square"/>
+          </g>
+          <g/>
+          <g>
+            <text style="font-size: 10.5px; font-family: 'DejaVu Sans',Arial,sans-serif; text-anchor: middle; fill: #435f70" x="658.929057" y="409.616759">+15</text>
+          </g>
+        </g>
+        <g>
+          <g>
+            <path d="M 723.783396 393.6384 L 723.783396 107.5752" clip-path="url(#p025d65e16c)" style="fill: none; stroke: #e3e9eb; stroke-width: 0.8; stroke-linecap: square"/>
+          </g>
+          <g/>
+          <g>
+            <text style="font-size: 10.5px; font-family: 'DejaVu Sans',Arial,sans-serif; text-anchor: middle; fill: #435f70" x="723.783396" y="409.616759">+20</text>
+          </g>
+        </g>
+        <g>
+          <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans',Arial,sans-serif; text-anchor: middle; fill: #132e44" x="418.968" y="433.538634">Change in Brent crude price  (dollars per barrel)</text>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <path d="M 75.24 386.414582 L 762.696 386.414582" clip-path="url(#p025d65e16c)" style="fill: none; stroke: #e3e9eb; stroke-width: 0.8; stroke-linecap: square"/>
+          </g>
+          <g/>
+          <g>
+            <text style="font-size: 10.5px; font-family: 'DejaVu Sans',Arial,sans-serif; text-anchor: end; fill: #435f70" x="67.24" y="390.403762">−100¢</text>
+          </g>
+        </g>
+        <g>
+          <g>
+            <path d="M 75.24 350.295491 L 762.696 350.295491" clip-path="url(#p025d65e16c)" style="fill: none; stroke: #e3e9eb; stroke-width: 0.8; stroke-linecap: square"/>
+          </g>
+          <g/>
+          <g>
+            <text style="font-size: 10.5px; font-family: 'DejaVu Sans',Arial,sans-serif; text-anchor: end; fill: #435f70" x="67.24" y="354.284671">−75¢</text>
+          </g>
+        </g>
+        <g>
+          <g>
+            <path d="M 75.24 314.1764 L 762.696 314.1764" clip-path="url(#p025d65e16c)" style="fill: none; stroke: #e3e9eb; stroke-width: 0.8; stroke-linecap: square"/>
+          </g>
+          <g/>
+          <g>
+            <text style="font-size: 10.5px; font-family: 'DejaVu Sans',Arial,sans-serif; text-anchor: end; fill: #435f70" x="67.24" y="318.16558">−50¢</text>
+          </g>
+        </g>
+        <g>
+          <g>
+            <path d="M 75.24 278.057309 L 762.696 278.057309" clip-path="url(#p025d65e16c)" style="fill: none; stroke: #e3e9eb; stroke-width: 0.8; stroke-linecap: square"/>
+          </g>
+          <g/>
+          <g>
+            <text style="font-size: 10.5px; font-family: 'DejaVu Sans',Arial,sans-serif; text-anchor: end; fill: #435f70" x="67.24" y="282.046489">−25¢</text>
+          </g>
+        </g>
+        <g>
+          <g>
+            <path d="M 75.24 241.938218 L 762.696 241.938218" clip-path="url(#p025d65e16c)" style="fill: none; stroke: #e3e9eb; stroke-width: 0.8; stroke-linecap: square"/>
+          </g>
+          <g/>
+          <g>
+            <text style="font-size: 10.5px; font-family: 'DejaVu Sans',Arial,sans-serif; text-anchor: end; fill: #435f70" x="67.24" y="245.927398">0¢</text>
+          </g>
+        </g>
+        <g>
+          <g>
+            <path d="M 75.24 205.819127 L 762.696 205.819127" clip-path="url(#p025d65e16c)" style="fill: none; stroke: #e3e9eb; stroke-width: 0.8; stroke-linecap: square"/>
+          </g>
+          <g/>
+          <g>
+            <text style="font-size: 10.5px; font-family: 'DejaVu Sans',Arial,sans-serif; text-anchor: end; fill: #435f70" x="67.24" y="209.808307">+25¢</text>
+          </g>
+        </g>
+        <g>
+          <g>
+            <path d="M 75.24 169.700036 L 762.696 169.700036" clip-path="url(#p025d65e16c)" style="fill: none; stroke: #e3e9eb; stroke-width: 0.8; stroke-linecap: square"/>
+          </g>
+          <g/>
+          <g>
+            <text style="font-size: 10.5px; font-family: 'DejaVu Sans',Arial,sans-serif; text-anchor: end; fill: #435f70" x="67.24" y="173.689216">+50¢</text>
+          </g>
+        </g>
+        <g>
+          <g>
+            <path d="M 75.24 133.580945 L 762.696 133.580945" clip-path="url(#p025d65e16c)" style="fill: none; stroke: #e3e9eb; stroke-width: 0.8; stroke-linecap: square"/>
+          </g>
+          <g/>
+          <g>
+            <text style="font-size: 10.5px; font-family: 'DejaVu Sans',Arial,sans-serif; text-anchor: end; fill: #435f70" x="67.24" y="137.570125">+75¢</text>
+          </g>
+        </g>
+        <g>
+          <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans',Arial,sans-serif; text-anchor: middle; fill: #132e44" x="19.237344" y="250.6068" transform="rotate(-90 19.237344 250.6068)">Change in gasoline price  (cents per gallon)</text>
+        </g>
+      </g>
+      <g>
+        <g clip-path="url(#p025d65e16c)" style="fill: #027e7a; fill-opacity: 0.62; stroke: #ffffff; stroke-opacity: 0.62; stroke-width: 0.5">
+          <circle cx="495.46" cy="229.20" r="3.16"/>
+          <circle cx="457.41" cy="221.82" r="3.16"/>
+          <circle cx="408.06" cy="249.38" r="3.16"/>
+          <circle cx="524.70" cy="238.75" r="3.16"/>
+          <circle cx="499.10" cy="220.78" r="3.16"/>
+          <circle cx="443.76" cy="253.82" r="3.16"/>
+          <circle cx="499.84" cy="254.44" r="3.16"/>
+          <circle cx="486.82" cy="229.55" r="3.16"/>
+          <circle cx="437.68" cy="244.55" r="3.16"/>
+          <circle cx="484.84" cy="244.10" r="3.16"/>
+          <circle cx="368.31" cy="252.70" r="3.16"/>
+          <circle cx="468.44" cy="241.30" r="3.16"/>
+          <circle cx="491.69" cy="241.57" r="3.16"/>
+          <circle cx="427.24" cy="247.79" r="3.16"/>
+          <circle cx="477.12" cy="221.37" r="3.16"/>
+          <circle cx="495.76" cy="220.25" r="3.16"/>
+          <circle cx="458.73" cy="254.29" r="3.16"/>
+          <circle cx="425.29" cy="270.21" r="3.16"/>
+          <circle cx="474.03" cy="241.92" r="3.16"/>
+          <circle cx="465.67" cy="227.38" r="3.16"/>
+          <circle cx="402.05" cy="271.71" r="3.16"/>
+          <circle cx="439.37" cy="262.87" r="3.16"/>
+          <circle cx="458.87" cy="254.15" r="3.16"/>
+          <circle cx="481.90" cy="238.87" r="3.16"/>
+          <circle cx="471.01" cy="241.00" r="3.16"/>
+          <circle cx="509.19" cy="222.36" r="3.16"/>
+          <circle cx="489.59" cy="220.59" r="3.16"/>
+          <circle cx="459.23" cy="242.70" r="3.16"/>
+          <circle cx="449.04" cy="243.31" r="3.16"/>
+          <circle cx="483.69" cy="239.81" r="3.16"/>
+          <circle cx="474.25" cy="242.12" r="3.16"/>
+          <circle cx="487.08" cy="241.38" r="3.16"/>
+          <circle cx="453.36" cy="235.34" r="3.16"/>
+          <circle cx="421.92" cy="245.73" r="3.16"/>
+          <circle cx="517.12" cy="246.73" r="3.16"/>
+          <circle cx="496.68" cy="231.58" r="3.16"/>
+          <circle cx="488.41" cy="219.47" r="3.16"/>
+          <circle cx="432.01" cy="230.38" r="3.16"/>
+          <circle cx="397.79" cy="256.96" r="3.16"/>
+          <circle cx="473.18" cy="255.19" r="3.16"/>
+          <circle cx="488.39" cy="242.58" r="3.16"/>
+          <circle cx="476.52" cy="239.09" r="3.16"/>
+          <circle cx="480.12" cy="226.37" r="3.16"/>
+          <circle cx="429.68" cy="233.48" r="3.16"/>
+          <circle cx="495.39" cy="258.60" r="3.16"/>
+          <circle cx="458.05" cy="249.38" r="3.16"/>
+          <circle cx="474.68" cy="246.73" r="3.16"/>
+          <circle cx="480.43" cy="228.51" r="3.16"/>
+          <circle cx="461.94" cy="230.99" r="3.16"/>
+          <circle cx="498.47" cy="229.15" r="3.16"/>
+          <circle cx="463.50" cy="233.02" r="3.16"/>
+          <circle cx="519.25" cy="215.12" r="3.16"/>
+          <circle cx="436.46" cy="243.98" r="3.16"/>
+          <circle cx="500.54" cy="250.32" r="3.16"/>
+          <circle cx="516.21" cy="246.74" r="3.16"/>
+          <circle cx="478.53" cy="243.13" r="3.16"/>
+          <circle cx="547.64" cy="223.19" r="3.16"/>
+          <circle cx="386.70" cy="244.84" r="3.16"/>
+          <circle cx="415.30" cy="261.93" r="3.16"/>
+          <circle cx="518.96" cy="243.41" r="3.16"/>
+          <circle cx="484.42" cy="230.50" r="3.16"/>
+          <circle cx="561.75" cy="217.49" r="3.16"/>
+          <circle cx="456.26" cy="218.35" r="3.16"/>
+          <circle cx="421.32" cy="253.68" r="3.16"/>
+          <circle cx="536.40" cy="242.76" r="3.16"/>
+          <circle cx="500.51" cy="222.51" r="3.16"/>
+          <circle cx="546.40" cy="213.59" r="3.16"/>
+          <circle cx="455.43" cy="181.68" r="3.16"/>
+          <circle cx="407.91" cy="268.88" r="3.16"/>
+          <circle cx="419.50" cy="308.40" r="3.16"/>
+          <circle cx="486.51" cy="252.30" r="3.16"/>
+          <circle cx="544.20" cy="223.07" r="3.16"/>
+          <circle cx="431.86" cy="247.08" r="3.16"/>
+          <circle cx="489.55" cy="221.03" r="3.16"/>
+          <circle cx="562.85" cy="196.10" r="3.16"/>
+          <circle cx="466.57" cy="218.13" r="3.16"/>
+          <circle cx="447.80" cy="245.16" r="3.16"/>
+          <circle cx="526.73" cy="228.05" r="3.16"/>
+          <circle cx="457.36" cy="246.11" r="3.16"/>
+          <circle cx="322.03" cy="299.26" r="3.16"/>
+          <circle cx="415.48" cy="286.78" r="3.16"/>
+          <circle cx="470.39" cy="244.16" r="3.16"/>
+          <circle cx="503.77" cy="229.87" r="3.16"/>
+          <circle cx="363.75" cy="252.48" r="3.16"/>
+          <circle cx="509.33" cy="236.46" r="3.16"/>
+          <circle cx="521.28" cy="200.76" r="3.16"/>
+          <circle cx="533.54" cy="201.16" r="3.16"/>
+          <circle cx="464.72" cy="198.45" r="3.16"/>
+          <circle cx="502.00" cy="254.94" r="3.16"/>
+          <circle cx="535.89" cy="255.14" r="3.16"/>
+          <circle cx="401.84" cy="267.78" r="3.16"/>
+          <circle cx="535.17" cy="239.41" r="3.16"/>
+          <circle cx="538.76" cy="241.97" r="3.16"/>
+          <circle cx="596.98" cy="201.92" r="3.16"/>
+          <circle cx="448.65" cy="250.84" r="3.16"/>
+          <circle cx="471.79" cy="238.42" r="3.16"/>
+          <circle cx="498.49" cy="244.14" r="3.16"/>
+          <circle cx="573.83" cy="210.66" r="3.16"/>
+          <circle cx="553.49" cy="211.02" r="3.16"/>
+          <circle cx="643.74" cy="197.48" r="3.16"/>
+          <circle cx="579.78" cy="200.26" r="3.16"/>
+          <circle cx="475.06" cy="240.88" r="3.16"/>
+          <circle cx="207.74" cy="282.83" r="3.16"/>
+          <circle cx="269.22" cy="252.90" r="3.16"/>
+          <circle cx="116.85" cy="336.04" r="3.16"/>
+          <circle cx="214.68" cy="372.58" r="3.16"/>
+          <circle cx="306.10" cy="308.40" r="3.16"/>
+          <circle cx="498.90" cy="227.31" r="3.16"/>
+          <circle cx="460.94" cy="222.51" r="3.16"/>
+          <circle cx="512.00" cy="236.76" r="3.16"/>
+          <circle cx="515.42" cy="228.88" r="3.16"/>
+          <circle cx="554.93" cy="210.66" r="3.16"/>
+          <circle cx="608.06" cy="189.19" r="3.16"/>
+          <circle cx="416.69" cy="256.98" r="3.16"/>
+          <circle cx="564.08" cy="228.95" r="3.16"/>
+          <circle cx="398.49" cy="250.95" r="3.16"/>
+          <circle cx="535.13" cy="242.34" r="3.16"/>
+          <circle cx="515.83" cy="227.47" r="3.16"/>
+          <circle cx="436.52" cy="248.32" r="3.16"/>
+          <circle cx="487.88" cy="226.37" r="3.16"/>
+          <circle cx="429.35" cy="252.20" r="3.16"/>
+          <circle cx="537.21" cy="223.50" r="3.16"/>
+          <circle cx="537.49" cy="230.86" r="3.16"/>
+          <circle cx="347.32" cy="243.68" r="3.16"/>
+          <circle cx="452.87" cy="257.06" r="3.16"/>
+          <circle cx="463.70" cy="242.34" r="3.16"/>
+          <circle cx="486.38" cy="241.79" r="3.16"/>
+          <circle cx="477.94" cy="245.52" r="3.16"/>
+          <circle cx="534.41" cy="228.14" r="3.16"/>
+          <circle cx="496.30" cy="233.49" r="3.16"/>
+          <circle cx="544.25" cy="222.58" r="3.16"/>
+          <circle cx="529.12" cy="227.23" r="3.16"/>
+          <circle cx="558.87" cy="225.15" r="3.16"/>
+          <circle cx="602.88" cy="191.34" r="3.16"/>
+          <circle cx="573.43" cy="207.52" r="3.16"/>
+          <circle cx="355.46" cy="226.52" r="3.16"/>
+          <circle cx="457.11" cy="274.62" r="3.16"/>
+          <circle cx="504.74" cy="246.24" r="3.16"/>
+          <circle cx="371.90" cy="243.51" r="3.16"/>
+          <circle cx="485.22" cy="246.01" r="3.16"/>
+          <circle cx="444.48" cy="265.52" r="3.16"/>
+          <circle cx="473.82" cy="251.22" r="3.16"/>
+          <circle cx="427.91" cy="258.99" r="3.16"/>
+          <circle cx="504.15" cy="225.43" r="3.16"/>
+          <circle cx="564.90" cy="213.15" r="3.16"/>
+          <circle cx="536.19" cy="202.57" r="3.16"/>
+          <circle cx="409.46" cy="234.91" r="3.16"/>
+          <circle cx="339.23" cy="266.23" r="3.16"/>
+          <circle cx="270.67" cy="269.89" r="3.16"/>
+          <circle cx="556.34" cy="256.32" r="3.16"/>
+          <circle cx="604.46" cy="201.15" r="3.16"/>
+          <circle cx="462.56" cy="223.59" r="3.16"/>
+          <circle cx="440.38" cy="256.80" r="3.16"/>
+          <circle cx="439.97" cy="284.39" r="3.16"/>
+          <circle cx="459.92" cy="262.36" r="3.16"/>
+          <circle cx="502.74" cy="240.77" r="3.16"/>
+          <circle cx="515.73" cy="191.15" r="3.16"/>
+          <circle cx="374.84" cy="235.98" r="3.16"/>
+          <circle cx="378.42" cy="262.32" r="3.16"/>
+          <circle cx="464.63" cy="235.50" r="3.16"/>
+          <circle cx="469.27" cy="240.31" r="3.16"/>
+          <circle cx="521.71" cy="246.99" r="3.16"/>
+          <circle cx="506.89" cy="244.43" r="3.16"/>
+          <circle cx="476.10" cy="247.91" r="3.16"/>
+          <circle cx="433.96" cy="269.19" r="3.16"/>
+          <circle cx="445.32" cy="256.53" r="3.16"/>
+          <circle cx="502.24" cy="237.08" r="3.16"/>
+          <circle cx="423.59" cy="236.72" r="3.16"/>
+          <circle cx="476.18" cy="235.62" r="3.16"/>
+          <circle cx="451.79" cy="216.37" r="3.16"/>
+          <circle cx="466.12" cy="223.51" r="3.16"/>
+          <circle cx="488.09" cy="240.20" r="3.16"/>
+          <circle cx="495.61" cy="239.21" r="3.16"/>
+          <circle cx="402.39" cy="253.55" r="3.16"/>
+          <circle cx="398.72" cy="259.96" r="3.16"/>
+          <circle cx="405.36" cy="253.54" r="3.16"/>
+          <circle cx="331.18" cy="275.99" r="3.16"/>
+          <circle cx="355.99" cy="279.25" r="3.16"/>
+          <circle cx="252.61" cy="295.34" r="3.16"/>
+          <circle cx="283.15" cy="303.61" r="3.16"/>
+          <circle cx="585.27" cy="227.42" r="3.16"/>
+          <circle cx="441.93" cy="206.20" r="3.16"/>
+          <circle cx="507.19" cy="241.16" r="3.16"/>
+          <circle cx="533.99" cy="205.93" r="3.16"/>
+          <circle cx="430.98" cy="229.90" r="3.16"/>
+          <circle cx="389.26" cy="243.11" r="3.16"/>
+          <circle cx="343.79" cy="264.66" r="3.16"/>
+          <circle cx="470.81" cy="281.08" r="3.16"/>
+          <circle cx="475.73" cy="252.81" r="3.16"/>
+          <circle cx="414.93" cy="261.01" r="3.16"/>
+          <circle cx="379.15" cy="259.35" r="3.16"/>
+          <circle cx="380.32" cy="254.80" r="3.16"/>
+          <circle cx="486.64" cy="268.65" r="3.16"/>
+          <circle cx="542.58" cy="212.30" r="3.16"/>
+          <circle cx="510.26" cy="221.13" r="3.16"/>
+          <circle cx="521.50" cy="219.48" r="3.16"/>
+          <circle cx="492.15" cy="227.88" r="3.16"/>
+          <circle cx="421.84" cy="260.21" r="3.16"/>
+          <circle cx="470.25" cy="250.81" r="3.16"/>
+          <circle cx="468.58" cy="236.03" r="3.16"/>
+          <circle cx="516.73" cy="237.47" r="3.16"/>
+          <circle cx="406.37" cy="251.75" r="3.16"/>
+          <circle cx="569.18" cy="231.43" r="3.16"/>
+          <circle cx="473.29" cy="228.25" r="3.16"/>
+          <circle cx="469.36" cy="248.44" r="3.16"/>
+          <circle cx="419.74" cy="238.90" r="3.16"/>
+          <circle cx="481.52" cy="228.61" r="3.16"/>
+          <circle cx="430.59" cy="245.67" r="3.16"/>
+          <circle cx="416.09" cy="248.43" r="3.16"/>
+          <circle cx="485.13" cy="248.69" r="3.16"/>
+          <circle cx="499.06" cy="230.32" r="3.16"/>
+          <circle cx="511.45" cy="203.65" r="3.16"/>
+          <circle cx="490.03" cy="262.20" r="3.16"/>
+          <circle cx="533.11" cy="233.49" r="3.16"/>
+          <circle cx="480.29" cy="254.47" r="3.16"/>
+          <circle cx="526.95" cy="230.69" r="3.16"/>
+          <circle cx="422.95" cy="237.22" r="3.16"/>
+          <circle cx="479.87" cy="241.36" r="3.16"/>
+          <circle cx="529.75" cy="217.99" r="3.16"/>
+          <circle cx="529.24" cy="221.17" r="3.16"/>
+          <circle cx="449.69" cy="243.38" r="3.16"/>
+          <circle cx="456.92" cy="248.03" r="3.16"/>
+          <circle cx="446.49" cy="243.79" r="3.16"/>
+          <circle cx="533.26" cy="241.97" r="3.16"/>
+          <circle cx="485.39" cy="238.40" r="3.16"/>
+          <circle cx="275.58" cy="272.68" r="3.16"/>
+          <circle cx="356.96" cy="282.63" r="3.16"/>
+          <circle cx="490.26" cy="258.96" r="3.16"/>
+          <circle cx="521.95" cy="233.05" r="3.16"/>
+          <circle cx="497.54" cy="212.07" r="3.16"/>
+          <circle cx="523.18" cy="201.14" r="3.16"/>
+          <circle cx="450.27" cy="233.15" r="3.16"/>
+          <circle cx="371.23" cy="262.67" r="3.16"/>
+          <circle cx="478.81" cy="238.43" r="3.16"/>
+          <circle cx="403.35" cy="259.13" r="3.16"/>
+          <circle cx="500.85" cy="246.10" r="3.16"/>
+          <circle cx="428.05" cy="236.91" r="3.16"/>
+          <circle cx="504.00" cy="246.16" r="3.16"/>
+          <circle cx="498.89" cy="248.11" r="3.16"/>
+          <circle cx="445.56" cy="242.99" r="3.16"/>
+          <circle cx="357.91" cy="257.22" r="3.16"/>
+          <circle cx="182.33" cy="271.96" r="3.16"/>
+          <circle cx="372.29" cy="298.82" r="3.16"/>
+          <circle cx="536.66" cy="237.75" r="3.16"/>
+          <circle cx="573.82" cy="211.21" r="3.16"/>
+          <circle cx="495.95" cy="227.34" r="3.16"/>
+          <circle cx="487.53" cy="242.06" r="3.16"/>
+          <circle cx="423.45" cy="241.89" r="3.16"/>
+          <circle cx="460.22" cy="245.51" r="3.16"/>
+          <circle cx="496.06" cy="249.13" r="3.16"/>
+          <circle cx="546.43" cy="229.36" r="3.16"/>
+          <circle cx="527.25" cy="221.86" r="3.16"/>
+          <circle cx="556.95" cy="217.85" r="3.16"/>
+          <circle cx="508.90" cy="197.24" r="3.16"/>
+          <circle cx="460.94" cy="235.03" r="3.16"/>
+          <circle cx="501.25" cy="223.60" r="3.16"/>
+          <circle cx="531.00" cy="230.59" r="3.16"/>
+          <circle cx="475.92" cy="231.50" r="3.16"/>
+          <circle cx="414.88" cy="238.79" r="3.16"/>
+          <circle cx="518.34" cy="239.45" r="3.16"/>
+          <circle cx="582.60" cy="225.25" r="3.16"/>
+          <circle cx="425.78" cy="226.87" r="3.16"/>
+          <circle cx="383.79" cy="254.70" r="3.16"/>
+          <circle cx="606.32" cy="240.77" r="3.16"/>
+          <circle cx="576.49" cy="212.66" r="3.16"/>
+          <circle cx="700.09" cy="140.15" r="3.16"/>
+          <circle cx="382.85" cy="258.30" r="3.16"/>
+          <circle cx="541.65" cy="193.52" r="3.16"/>
+          <circle cx="536.73" cy="171.81" r="3.16"/>
+          <circle cx="303.01" cy="295.36" r="3.16"/>
+          <circle cx="365.66" cy="326.35" r="3.16"/>
+          <circle cx="373.12" cy="281.63" r="3.16"/>
+          <circle cx="504.71" cy="225.33" r="3.16"/>
+          <circle cx="428.31" cy="260.75" r="3.16"/>
+          <circle cx="341.98" cy="310.56" r="3.16"/>
+          <circle cx="497.81" cy="223.27" r="3.16"/>
+          <circle cx="458.54" cy="234.78" r="3.16"/>
+          <circle cx="407.61" cy="237.13" r="3.16"/>
+          <circle cx="519.87" cy="215.79" r="3.16"/>
+          <circle cx="363.34" cy="248.90" r="3.16"/>
+          <circle cx="454.35" cy="239.60" r="3.16"/>
+          <circle cx="530.96" cy="238.18" r="3.16"/>
+          <circle cx="529.99" cy="206.87" r="3.16"/>
+          <circle cx="561.71" cy="242.48" r="3.16"/>
+          <circle cx="416.04" cy="274.19" r="3.16"/>
+          <circle cx="376.67" cy="284.53" r="3.16"/>
+          <circle cx="404.11" cy="268.52" r="3.16"/>
+          <circle cx="484.72" cy="250.40" r="3.16"/>
+        </g>
+      </g>
+      <g>
+        <path d="M 464.366038 393.6384 L 464.366038 107.5752" clip-path="url(#p025d65e16c)" style="fill: none; stroke: #8196a1; stroke-width: 1.05; stroke-linecap: square"/>
+      </g>
+      <g>
+        <path d="M 75.24 241.938218 L 762.696 241.938218" clip-path="url(#p025d65e16c)" style="fill: none; stroke: #8196a1; stroke-width: 1.05; stroke-linecap: square"/>
+      </g>
+      <g>
+        <path d="M 268.916883 365.212518 Q 244.768201 368.493107 220.619519 371.773696" style="fill: none; stroke: #b14520; stroke-width: 1.2; stroke-linecap: round"/>
+      </g>
+      <g>
+        <g>
+          <path d="M 262.020498 364.809231 L 389.073936 364.809231 Q 390.798936 364.809231 390.798936 363.084231 L 390.798936 351.954387 Q 390.798936 350.229387 389.073936 350.229387 L 262.020498 350.229387 Q 260.295498 350.229387 260.295498 351.954387 L 260.295498 363.084231 Q 260.295498 364.809231 262.020498 364.809231 z" style="fill: #ffffff"/>
+        </g>
+        <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans',Arial,sans-serif; text-anchor: start; fill: #b14520" x="262.020498" y="360.69259">Nov 2008   −90.43¢</text>
+      </g>
+      <g>
+        <path d="M 645.494382 139.158847 Q 669.789549 139.602004 694.084716 140.04516" style="fill: none; stroke: #b14520; stroke-width: 1.2; stroke-linecap: round"/>
+      </g>
+      <g>
+        <g>
+          <path d="M 513.861951 145.205158 L 640.769842 145.205158 Q 642.494842 145.205158 642.494842 143.480158 L 642.494842 132.350314 Q 642.494842 130.625314 640.769842 130.625314 L 513.861951 130.625314 Q 512.136951 130.625314 512.136951 132.350314 L 512.136951 143.480158 Q 512.136951 145.205158 513.861951 145.205158 z" style="fill: #ffffff"/>
+        </g>
+        <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans',Arial,sans-serif; text-anchor: end; fill: #b14520" x="640.769842" y="141.088518">Mar 2022   +70.45¢</text>
+      </g>
+      <g>
+        <g clip-path="url(#p025d65e16c)" style="fill: #b14520; stroke: #ffffff">
+          <circle cx="214.68" cy="372.58" r="4.64"/>
+        </g>
+      </g>
+      <g>
+        <g clip-path="url(#p025d65e16c)" style="fill: #b14520; stroke: #ffffff">
+          <circle cx="700.09" cy="140.15" r="4.64"/>
+        </g>
+      </g>
+    </g>
+    <g>
+      <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans',Arial,sans-serif; text-anchor: start; fill: #007975" x="30.096" y="34.7328">U.S. REGULAR GASOLINE     /     FEB 2000 – JAN 2024</text>
+    </g>
+    <g>
+      <text style="font-weight: 700; font-size: 20.5px; font-family: 'DejaVu Sans',Arial,sans-serif; text-anchor: start; fill: #132e44" x="28.512" y="69.948">Gasoline and Brent moved together in 215 of 288 months</text>
+    </g>
+    <g>
+      <text style="font-size: 11px; font-family: 'DejaVu Sans',Arial,sans-serif; text-anchor: start; fill: #435f70" x="30.096" y="97.4448">Each dot shows one month’s change from the previous month. The labels mark the largest swings at the pump.</text>
+    </g>
+    <g>
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans',Arial,sans-serif; text-anchor: start; fill: #435f70" x="30.096" y="465.0336">Source   Federal Reserve Economic Data (GASREGW, POILBREUSDM)     /     288 monthly changes</text>
+    </g>
+  </g>
+  <defs>
+    <clipPath id="p025d65e16c">
+      <rect x="75.24" y="107.5752" width="687.456" height="286.0632"/>
+    </clipPath>
+  </defs>
+</svg>
