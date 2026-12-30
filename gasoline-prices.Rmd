@@ -1,0 +1,173 @@
+---
+title: "What explains changes in U.S. gasoline prices?"
+author: "Ateh Nji-Tanji"
+date: "May 2024"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    theme: readable
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, fig.width = 9, fig.height = 5, dpi = 120,
+                      fig.align = "center", message = FALSE)
+library(tseries)
+library(dplyr)
+```
+
+## Research question
+
+How closely did changes in the price of U.S. regular gasoline track changes in Brent crude and six other indicators? I compare two ordinary least squares models estimated on the same months. The outcome is the monthly change in the average retail price of a gallon of regular gasoline.
+
+## Check the monthly series
+
+The data cover January 2000 through January 2024. The dates use day/month/year. I check the sequence before taking differences so that adjacent rows represent adjacent months.
+
+```{r data}
+dt <- read.csv("monthly-data.csv", stringsAsFactors = FALSE)
+dt$observation_date <- as.Date(dt$observation_date, format = "%d/%m/%Y")
+months_expected <- seq(as.Date("2000-01-01"), as.Date("2024-01-01"), by = "month")
+vars <- c("Gas_price", "Crude_prices", "Pgrowth_rate", "fff_rate",
+          "Income_rate", "Veh_sold", "Ridership", "us_euro")
+stopifnot(nrow(dt) == length(months_expected), all(dt$observation_date == months_expected),
+          all(vapply(dt[vars], is.numeric, logical(1))),
+          all(is.finite(as.matrix(dt[vars]))))
+series <- lapply(dt[vars], ts, start = c(2000, 1), frequency = 12)
+```
+
+```{r histories, fig.height=9}
+titles <- c("Regular gasoline ($/gallon)", "Brent crude ($/barrel)",
+            "Monthly population growth (%)", "Federal funds rate (% change)",
+            "Real disposable income (% change)", "Vehicle sales (millions, annual rate)",
+            "Transit ridership (thousands of trips)", "Exchange rate (USD/euro)")
+old_par <- par(mfrow = c(4, 2), mar = c(2.3, 4.6, 2.4, 0.7))
+for (i in seq_along(series)) {
+  plot(series[[i]], main = titles[i], xlab = "", ylab = "",
+       col = "#007975", col.main = "#132E44", las = 1, cex.axis = 0.8)
+}
+par(old_par)
+```
+
+## Test for unit roots
+
+The Augmented Dickey–Fuller (ADF) test starts with a unit root as its null hypothesis. At the 5% threshold, only the two series already measuring changes in income and the federal funds rate reject that null in the initial tests. For the other six, I subtract the previous month's value and repeat the test.
+
+```{r stationarity}
+adf_table <- function(inputs) {
+  # tseries bounds small p-values at 0.01. Display that boundary explicitly.
+  results <- lapply(inputs, function(x) suppressWarnings(tseries::adf.test(x)))
+  data.frame(
+    Series = names(inputs),
+    ADF = vapply(results, function(z) unname(z$statistic), numeric(1)),
+    Lags = vapply(results, function(z) unname(z$parameter), numeric(1)),
+    p = vapply(results, function(z) {
+      if (z$p.value <= 0.01) "<= 0.01" else sprintf("%.4f", z$p.value)
+    }, character(1)),
+    row.names = NULL
+  )
+}
+knitr::kable(adf_table(series), digits = 4, caption = "Original inputs")
+to_difference <- c("Gas_price", "Crude_prices", "Pgrowth_rate",
+                   "Veh_sold", "Ridership", "us_euro")
+changes <- lapply(series[to_difference], diff)
+knitr::kable(adf_table(changes), digits = 4, caption = "First differences")
+```
+
+All six differenced series reject the unit-root null at 5%. A difference in the population growth rate measures a change in growth in percentage points.
+
+## Align the observations
+
+The first difference for February 2000 uses January as its base. The original income and federal funds series are already percentage changes, so I drop only their first row to align the dates.
+
+```{r align}
+model_data <- data.frame(
+  month = dt$observation_date[-1],
+  gas = as.numeric(changes$Gas_price),
+  growth = as.numeric(changes$Pgrowth_rate),
+  vehicles = as.numeric(changes$Veh_sold),
+  brent = as.numeric(changes$Crude_prices),
+  exchange = as.numeric(changes$us_euro),
+  income = dt$Income_rate[-1],
+  fed = dt$fff_rate[-1],
+  transit = as.numeric(changes$Ridership)
+)
+stopifnot(nrow(model_data) == 288L, !anyNA(model_data))
+```
+
+## Compare changes in oil and gasoline prices
+
+The graphic summarizes the two raw price differences before controlling for other indicators.
+
+```{r comovement}
+same_way <- with(model_data, sum(gas * brent > 0))
+extremes <- with(model_data, c(which.min(gas), which.max(gas)))
+with(model_data, {
+  plot(brent, gas * 100, type = "n", bty = "n", las = 1,
+       xlab = "Change in Brent crude (dollars per barrel)",
+       ylab = "Change in gasoline (cents per gallon)",
+       main = sprintf("Prices moved together in %d of %d months",
+                      same_way, nrow(model_data)))
+  grid(col = "#E3E9EB")
+  abline(h = 0, v = 0, col = "#8196A1")
+  points(brent, gas * 100, pch = 16, col = "#00797599")
+  points(brent[extremes], gas[extremes] * 100, pch = 16, col = "#B14520")
+  text(brent[extremes], gas[extremes] * 100, format(month[extremes], "%b %Y"),
+       pos = c(4, 2), col = "#B14520")
+})
+```
+
+## Compare the two models
+
+I kept the three predictors with nominal p-values below 0.05 in the full model. The reduced model uses the same sample, so this comparison is descriptive.
+
+```{r regressions}
+full <- lm(gas ~ growth + vehicles + brent + exchange + income + fed + transit,
+           data = model_data)
+reduced <- lm(gas ~ growth + brent + fed, data = model_data)
+fit_row <- function(fit) {
+  s <- summary(fit)
+  data.frame(Months = nobs(fit), Predictors = length(coef(fit)) - 1,
+             R2 = s$r.squared, Adjusted_R2 = s$adj.r.squared,
+             Residual_SE = s$sigma)
+}
+comparison <- dplyr::bind_rows(Full = fit_row(full), Reduced = fit_row(reduced),
+                               .id = "Model")
+knitr::kable(comparison, digits = 4)
+summary(full)
+summary(reduced)
+```
+
+```{r verify}
+cents_per_ten <- unname(coef(reduced)["brent"]) * 10 * 100
+stopifnot(all(comparison$Months == 288L),
+          all(round(comparison$R2, 4) == c(0.6133, 0.6112)),
+          all(round(comparison$Adjusted_R2, 4) == c(0.6037, 0.6071)),
+          round(cents_per_ten, 1) == 21.3, same_way == 215L)
+```
+
+Holding the change in population growth and the percentage change in the effective federal funds rate fixed, a rise of 10 dollars per barrel of Brent coincided with an estimated **`r round(cents_per_ten, 1)` cents more per gallon** of gasoline. Adjusted R² increased slightly when I dropped the other four predictors.
+
+## Inspect the residuals
+
+```{r diagnostics, fig.height=7}
+old_par <- par(mfrow = c(2, 2))
+plot(reduced)
+par(old_par)
+```
+
+```{r largest-residuals}
+errors <- data.frame(month = model_data$month,
+                     observed_cents = model_data$gas * 100,
+                     fitted_cents = unname(fitted(reduced)) * 100,
+                     residual_cents = unname(residuals(reduced)) * 100)
+largest <- head(order(abs(errors$residual_cents), decreasing = TRUE), 5)
+knitr::kable(errors[largest, ], digits = 2, row.names = FALSE,
+             caption = "Five largest absolute residuals, in cents per gallon")
+```
+
+August 2022 had the largest absolute residual. The observed fall in gasoline prices exceeded the fitted fall by roughly 49 cents per gallon.
+
+## Interpretation and limits
+
+The three-predictor model explained 61.12% of the variation in monthly changes during the sample. The estimates describe associations. Seasonal effects, delayed responses and serial dependence could affect the results. The original tests use conventional OLS standard errors and the same data for selection and estimation. A follow-up analysis could examine lagged effects, check for autocorrelation and evaluate forecasts on later months using only information available at the time.
